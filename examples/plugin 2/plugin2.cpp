@@ -1,5 +1,6 @@
 #include "plugin2.hpp"
 #include <iostream>
+#include <format>
 
 void examples::Plugin2::on_load() noexcept
 {
